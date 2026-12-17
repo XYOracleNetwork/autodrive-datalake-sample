@@ -30,8 +30,8 @@
   "devDependencies": {
     "@ariestools/cli": "~0.1.20",
     "@ariestools/eslint-config-flat": "~10.0.5",
-    "@ariestools/toolchain": "~10.0.5",
-    "@ariestools/tsconfig": "~10.0.5",
+    "@ariestools/toolchain": "~11.4.0",
+    "@ariestools/tsconfig": "~11.4.0",
     "@ariestools/vitest-config": "~10.0.5",
     "@aws-sdk/client-s3": "~3.1128.0",
     "@types/node": "~26.5.0",
