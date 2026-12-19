@@ -1,12 +1,17 @@
-name: CI
+name: Validate
 
 on:
-  pull_request:
+  workflow_dispatch:
   push:
     branches: [main]
+  pull_request:
 
 permissions:
   contents: read
+
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   validate:
@@ -14,17 +19,23 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
-      - uses: pnpm/action-setup@v6.1.0
+        with:
+          fetch-depth: 0
+      - name: Configure git line endings
+        run: |
+          git config core.autocrlf false
+          git config core.eol lf
+      - uses: pnpm/action-setup@v6.1.1
+        with:
+          version: latest-12
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
           node-version-file: .node-version
           cache: pnpm
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
-      - name: Normalize local Git settings for toolchain policy
-        run: pnpm xy git lint --fix
       - name: Check repository policy
-        run: pnpm check
+        run: pnpm xy check --no-defer --offline
       - name: Build and lint
         run: pnpm build
       - name: Run offline tests

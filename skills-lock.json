@@ -1,47 +1,54 @@
 {
-  "version": 1,
   "skills": {
     "ariestools-sdk": {
-      "source": "ariestools/ariestools-skills",
-      "sourceType": "github",
+      "computedHash": "d9e6f47f2c4af9429ad50c3c59daa61ff0660024450700f4d108a3c2c8104c17",
       "skillPath": "skills/ariestools-sdk/SKILL.md",
-      "computedHash": "1422a6b2ae7988cf59f42ac2b9fcb978b832a751dd24fd8af3d38900cf84e32f"
+      "source": "ariestools/ariestools-skills",
+      "sourceType": "github"
+    },
+    "xl1-dapp-kit": {
+      "commit": "540f6ed77abba19281d68a51eafe6c176b459ce6",
+      "computedHash": "eebfa7624ddc0a726fb0c530b04e83a8a57a9e591902cb1e3b34a20fc4171197",
+      "skillPath": "skills/xl1-dapp-kit/SKILL.md",
+      "source": "XYOracleNetwork/xyo-skills",
+      "sourceType": "github"
     },
     "xl1-knowledge": {
-      "source": "XYOracleNetwork/xyo-skills",
-      "sourceType": "github",
+      "computedHash": "ae51b2166998179faa526ef5c9c0155bcb77c8feaf135d9df288dabf2f8824ef",
       "skillPath": "skills/xl1-knowledge/SKILL.md",
-      "computedHash": "0beed77f0cec9813e42fbcca527eb783b0e01f3ac1c824428f76e07e02b95e67"
+      "source": "XYOracleNetwork/xyo-skills",
+      "sourceType": "github"
     },
     "xl1-patterns": {
-      "source": "XYOracleNetwork/xyo-skills",
-      "sourceType": "github",
+      "computedHash": "29a12fce8f00513d4678f52f08558090be73e66a3d269c0acfba10722366853d",
       "skillPath": "skills/xl1-patterns/SKILL.md",
-      "computedHash": "de3bbedc4421174c1d697931299f69aa469b9da3ae9f114da45235f56f200644"
+      "source": "XYOracleNetwork/xyo-skills",
+      "sourceType": "github"
     },
     "xl1-testing": {
-      "source": "XYOracleNetwork/xyo-skills",
-      "sourceType": "github",
+      "computedHash": "efdbf307a47f172e3da4424ff312a2e2f1d03c421b325583e7dd785f6170e362",
       "skillPath": "skills/xl1-testing/SKILL.md",
-      "computedHash": "fe55cb888f90672b0a9510a019272be58d313a806a9e7ab5a3e557b21511693c"
+      "source": "XYOracleNetwork/xyo-skills",
+      "sourceType": "github"
     },
     "xy-development": {
-      "source": "ariestools/ariestools-skills",
-      "sourceType": "github",
+      "computedHash": "224f606a1014ed45dc6b9a8da68e640846577f6bc44fd8314fe1636bae07076f",
       "skillPath": "skills/xy-development/SKILL.md",
-      "computedHash": "d098d59eb80580abf1bbcf494d5b13218f2c973a8d1dcde229c7ade93d72a6f2"
+      "source": "ariestools/ariestools-skills",
+      "sourceType": "github"
     },
     "xy-toolchain": {
-      "source": "ariestools/ariestools-skills",
-      "sourceType": "github",
+      "computedHash": "ffaf58713fb3f4716b69a54bb43c9a0275931456c8b60c461b930b543a3bcfe0",
       "skillPath": "skills/xy-toolchain/SKILL.md",
-      "computedHash": "e7d614a1cc3be68458e3f7df681ddb7cc76c6f5b8efa7670ce716f0e5465b2a9"
+      "source": "ariestools/ariestools-skills",
+      "sourceType": "github"
     },
     "xyo-knowledge": {
-      "source": "XYOracleNetwork/xyo-skills",
-      "sourceType": "github",
+      "computedHash": "e8020c3bec327cea7021996bab25d4f81439b4a4ff96ebfeb8eac5d3f6cf3acc",
       "skillPath": "skills/xyo-knowledge/SKILL.md",
-      "computedHash": "63c31a9618f8f1a14a1dda0c03cdd053756378a6214cb41c09a5191d1952e9d6"
+      "source": "XYOracleNetwork/xyo-skills",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
